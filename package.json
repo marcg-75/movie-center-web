@@ -86,6 +86,7 @@
   "packageManager": "pnpm@10.34.9",
   "pnpm": {
     "overrides": {
+      "http-proxy-middleware@>=0.16.0 <2.0.12": "2.0.12",
       "minimatch@>=7.0.0 <11.0.7": "11.0.7",
       "picomatch@<2.3.2": "2.3.2",
       "websocket-driver@<0.8.0": "0.8.0"
